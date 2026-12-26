@@ -1,7 +1,6 @@
 class Toolkitbox < Formula
   desc "Terminal dashboard for MCP servers, skills, and agents across 26 AI coding tools"
   homepage "https://github.com/ar4eve/toolkitbox"
-  version "0.2.1"
   license "MIT"
 
   on_macos do
